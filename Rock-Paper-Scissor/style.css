@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px;
+  gap: 80px;
+  background: green;
+  text-align: center;
+}
+
+.container h3 {
+  text-align: center;
+}
+
+
+.player button,
+.computer button {
+  padding: 18px;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.main {
+  text-align: center;
+  padding: 8px 12px;
+  background: lightcoral;
+}
+
+.main button {
+  padding: 8px 12px;
+margin: 0  20px;
+}
